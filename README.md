@@ -1,6 +1,6 @@
 # farcaster token bot
 
-clone this repository to easily spin-up a farcaster bot that tracks a token.
+Clone this repository to easily spin-up a farcaster bot that tracks a token.
 
 currently supports erc20, some tweaks are needed to track erc721 and erc1155.
 
